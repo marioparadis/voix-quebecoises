@@ -1,5 +1,15 @@
 {
  "maj": "2026-12-08",
- "gardees": [],
- "zoe": ""
+ "gardees": [
+  {
+   "id": "GMiYOSKrjrtKjU1G8xyM",
+   "proprio": "95c75e9ab8c96adfd09ccee16d29e10ea2257545b817780bca7249c32d69b441",
+   "nom": "Kasandra",
+   "nomComplet": "Kasandra - Natural Quebecer UGC ad",
+   "genre": "female",
+   "age": "middle_aged",
+   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/8dc5467bc9d84bf3a384070b598e720d/voices/GMiYOSKrjrtKjU1G8xyM/OX3NKnP21KZupPoRXJGW.mp3"
+  }
+ ],
+ "zoe": "GMiYOSKrjrtKjU1G8xyM"
 }
